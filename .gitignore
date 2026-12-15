@@ -1,76 +1,27 @@
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 .env
-cache/
-outputs/*
-!outputs/snapshot/
-!outputs/snapshot/**
+.ruff_cache/
 .DS_Store
 
+# Local data, caches and review state
+cache/
+local_state/
 sources/sec/companyfacts/
 sources/sec/submissions/
+sources/refreshed/
+sources/new_capture/
 *.metadata.json
-outputs/rebuilt*/
-outputs/ci_v2/
-!outputs/v2/
-!outputs/v2/**
-outputs/v3/*
-!outputs/v3/run_manifest.json
-!outputs/v3/coverage.csv
-!outputs/v3/standardized_facts.csv
-!outputs/v3/audit_summary.md
-!outputs/v3/v2_v3_comparison.csv
-!outputs/v3/audit_results.csv
-outputs/v3_initial/
-outputs/ci_v3/
-!sources/sec/sha256.json
-!sources/sec/upload_manifest.json
-
-# V4: retain compact recruiter demonstration; exclude reproducible heavy evidence and private local reviews.
-local_state/
 *.sqlite-journal
 *.sqlite-wal
 *.sqlite-shm
 *.log
-baseline/*.zip
-sources/refreshed/
-sources/new_capture/
-!outputs/v3/dashboard.html
-!outputs/v3/periods.csv
-!outputs/v3/analytics.csv
-!outputs/v4/
-outputs/v4/*
-!outputs/v4/dashboard.html
-!outputs/v4/demo.json
-!outputs/v4/run_manifest.json
-!outputs/v4/periods.csv
-!outputs/v4/companies.csv
-!outputs/v4/filings.csv
-!outputs/v4/standardized_facts.csv
-!outputs/v4/analytics.csv
-!outputs/v4/audit_results.csv
-!outputs/v4/coverage.csv
-!outputs/v4/dq_issues.csv
-!outputs/v4/advanced_ratios.csv
-!outputs/v4/anomaly_indicators.csv
-!outputs/v4/scenario_example.csv
-!outputs/v4/v2_v3_comparison.csv
 
-# Parent directory must be unignored before individual V3 compact files.
-!outputs/v3/
-outputs/v3/*
-!outputs/v3/run_manifest.json
-!outputs/v3/coverage.csv
-!outputs/v3/standardized_facts.csv
-!outputs/v3/audit_summary.md
-!outputs/v3/v2_v3_comparison.csv
-!outputs/v3/audit_results.csv
-!outputs/v3/dashboard.html
-!outputs/v3/periods.csv
-!outputs/v3/analytics.csv
-
-# Keep compact V3 tables for offline reproduction.
-!outputs/v3/companies.csv
-!outputs/v3/dq_issues.csv
-!outputs/v3/filings.csv
+# Pipeline outputs: only the compact published release in outputs/latest is versioned
+outputs/*
+!outputs/latest/
+outputs/latest/raw_facts.csv
+outputs/latest/transformation_log.csv
+outputs/latest/finsight.sqlite

@@ -1,2 +1,3 @@
-"""FinSight — financial statement intelligence and audit analytics."""
-__version__ = '1.0.0'
+"""FinSight: financial statement intelligence and audit analytics on SEC XBRL data."""
+
+__version__ = "4.1.0"
