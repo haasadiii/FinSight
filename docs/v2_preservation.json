@@ -1,0 +1,11 @@
+{
+  "v2_archive_sha256": "ed7d2a2eea90bf399dffde3eb96d3c6b506e55951f2f1bdbf23db1c669e7e9f9",
+  "unchanged_or_archived_original_files": 88,
+  "intentionally_updated": [
+    "README.md (original saved README_V2.md)",
+    ".github/workflows/ci.yml (original archived)",
+    ".gitignore",
+    "CHANGELOG.md"
+  ],
+  "unexplained_changes": []
+}

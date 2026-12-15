@@ -1,0 +1,30 @@
+{
+  "scope": "Fresh subprocess, local SEC bytes through CSV/SQLite/dashboard/manifest, excludes acquisition, workbook/PDF creation and browser startup. V4 includes extra ratios, compact data and normalized evidence bridges. Filesystem caches not cleared.",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runs_each": 3,
+  "samples_seconds": {
+    "V3": [
+      4.2578258640005515,
+      3.5870254569999815,
+      3.982963989000382
+    ],
+    "V4": [
+      3.9196009229999618,
+      4.036882063999656,
+      4.082439512000747
+    ]
+  },
+  "summary": {
+    "V3": {
+      "min": 3.5870254569999815,
+      "median": 3.982963989000382,
+      "max": 4.2578258640005515
+    },
+    "V4": {
+      "min": 3.9196009229999618,
+      "median": 4.036882063999656,
+      "max": 4.082439512000747
+    }
+  }
+}

@@ -1,0 +1,11 @@
+ticker,folder,filename,url
+MSFT,companyfacts,CIK0000789019.json,https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json
+MSFT,submissions,CIK0000789019.json,https://data.sec.gov/submissions/CIK0000789019.json
+AAPL,companyfacts,CIK0000320193.json,https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json
+AAPL,submissions,CIK0000320193.json,https://data.sec.gov/submissions/CIK0000320193.json
+GOOGL,companyfacts,CIK0001652044.json,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json
+GOOGL,submissions,CIK0001652044.json,https://data.sec.gov/submissions/CIK0001652044.json
+AMZN,companyfacts,CIK0001018724.json,https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json
+AMZN,submissions,CIK0001018724.json,https://data.sec.gov/submissions/CIK0001018724.json
+META,companyfacts,CIK0001326801.json,https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json
+META,submissions,CIK0001326801.json,https://data.sec.gov/submissions/CIK0001326801.json

@@ -1,0 +1,4 @@
+2026-12-14 | Direct SEC API acquisition attempt
+Command: curl -L --max-time 12 -sS -D /tmp/sec_headers -o /tmp/sec_response https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json
+Observed: curl: (6) Could not resolve host: data.sec.gov
+No response file created. Web retrieval of the same API URL reported not accessible. All five URLs share data.sec.gov; no API response is represented as captured. Original 10-K filing web retrieval succeeded for the five issuers used in verification and supplementation. See docs/local_sec.md.

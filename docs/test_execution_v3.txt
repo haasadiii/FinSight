@@ -1,0 +1,81 @@
+test_cache_integrity (test_finsight.SelectionTests.test_cache_integrity) ... ok
+test_companyfacts_parser (test_finsight.SelectionTests.test_companyfacts_parser) ... ok
+test_duplicate_and_conflict (test_finsight.SelectionTests.test_duplicate_and_conflict) ... ok
+test_numbers_and_transition (test_finsight.SelectionTests.test_numbers_and_transition) ... ok
+test_period_classification (test_finsight.SelectionTests.test_period_classification) ... ok
+test_reject_bad_observations (test_finsight.SelectionTests.test_reject_bad_observations) ... ok
+test_revision_and_original_policy (test_finsight.SelectionTests.test_revision_and_original_policy) ... ok
+test_comparative_and_no_invented_liabilities (test_finsight.SnapshotTests.test_comparative_and_no_invented_liabilities) ... ok
+test_database_and_repeatability (test_finsight.SnapshotTests.test_database_and_repeatability) ... ok
+test_known_values_and_53_week_year (test_finsight.SnapshotTests.test_known_values_and_53_week_year) ... ok
+test_lineage (test_finsight.SnapshotTests.test_lineage) ... ok
+test_scope_and_core (test_finsight.SnapshotTests.test_scope_and_core) ... ok
+test_alias_change (test_v2.V2Tests.test_alias_change) ... ok
+test_cash_arithmetic (test_v2.V2Tests.test_cash_arithmetic) ... ok
+test_cash_no_assumed_fx (test_v2.V2Tests.test_cash_no_assumed_fx) ... ok
+test_coverage_no_imputation (test_v2.V2Tests.test_coverage_no_imputation) ... ok
+test_hash_and_lineage (test_v2.V2Tests.test_hash_and_lineage) ... ok
+test_local_integration (test_v2.V2Tests.test_local_integration) ... ok
+test_missing_local_file (test_v2.V2Tests.test_missing_local_file) ... ok
+test_peer_exact_end (test_v2.V2Tests.test_peer_exact_end) ... ok
+test_tax_independent (test_v2.V2Tests.test_tax_independent) ... ok
+test_verification (test_v2.V2Tests.test_verification) ... ok
+test_audit_lineage_and_integrity (test_v3.GenuineIntegration.test_audit_lineage_and_integrity) ... ok
+test_cash_arithmetic_independent (test_v3.GenuineIntegration.test_cash_arithmetic_independent) ... ok
+test_comparison (test_v3.GenuineIntegration.test_comparison) ... ok
+test_every_selected_pointer (test_v3.GenuineIntegration.test_every_selected_pointer) ... ok
+test_manifest_and_rebuild (test_v3.GenuineIntegration.test_manifest_and_rebuild) ... ok
+test_no_scope_coercion (test_v3.GenuineIntegration.test_no_scope_coercion) ... ok
+test_periods (test_v3.GenuineIntegration.test_periods) ... ok
+test_revenue_independent_anchors (test_v3.GenuineIntegration.test_revenue_independent_anchors) ... ok
+test_source_hashes (test_v3.GenuineIntegration.test_source_hashes) ... ok
+test_tax_ratio_independent (test_v3.GenuineIntegration.test_tax_ratio_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 4.134s
+
+OK
+{
+  "mode": "snapshot",
+  "counts": {
+    "companies": 5,
+    "periods": 25,
+    "filings": 15,
+    "raw_facts": 546,
+    "standardized_facts": 700,
+    "transformation_log": 745,
+    "dq_issues": 200,
+    "analytics": 25,
+    "audit_results": 225,
+    "coverage": 28
+  },
+  "selected_count": 501,
+  "test_counts": {
+    "PASS": 149,
+    "NOT_TESTED": 52,
+    "FLAG": 24
+  }
+}
+Outputs: /tmp/tmpnvgls25c/a
+{
+  "mode": "snapshot",
+  "counts": {
+    "companies": 5,
+    "periods": 25,
+    "filings": 15,
+    "raw_facts": 546,
+    "standardized_facts": 700,
+    "transformation_log": 745,
+    "dq_issues": 200,
+    "analytics": 25,
+    "audit_results": 225,
+    "coverage": 28
+  },
+  "selected_count": 501,
+  "test_counts": {
+    "PASS": 149,
+    "NOT_TESTED": 52,
+    "FLAG": 24
+  }
+}
+Outputs: /tmp/tmpnvgls25c/b

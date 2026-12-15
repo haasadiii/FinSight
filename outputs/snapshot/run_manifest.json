@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-12-14",
+  "counts": {
+    "analytics": 25,
+    "audit_results": 225,
+    "companies": 5,
+    "coverage": 28,
+    "dq_issues": 200,
+    "filings": 15,
+    "periods": 25,
+    "raw_facts": 546,
+    "standardized_facts": 700,
+    "transformation_log": 745
+  },
+  "input_sha256": {
+    "companies.json": "0a8134da0a1bc1ef8b2b0da45dfe1857a4fbfeb1ca7458fbdd519a84a3b0f233",
+    "snapshot_facts.csv": "ed569a221f8fd6b8e9d8e75a621634f77522674fa4a00c4baa4a952d419abc49",
+    "snapshot_filings.csv": "6bb7e8647861d347e02c59231325e69752538f4e2a605118f7d8e988f6bacbb4",
+    "snapshot_periods.csv": "4255c75bf9828d7c032a6a009d1583c65fd73179967284746ced67ed87a3c7d0",
+    "taxonomy.json": "a6ea93167c9c7d85b4e513bbaac95aa7fe68c72faaa9ae00ee51bfbd53514eef",
+    "thresholds.json": "4551be8d7d404e2370bcf9a08484c91c6bd79590c91618caa5276282abea524a"
+  },
+  "mode": "snapshot",
+  "output_sha256": {
+    "analytics.csv": "9d1caa43d7eb5df0707385b90165b4e8e94fe08aa0d10371b3e756ab393aa4ec",
+    "audit_results.csv": "c11a919f9f260f4115c0a3c6ae8fe52248b25104aa2a44e86f8ad8d47df2b1b0",
+    "audit_summary.md": "8d1e978b5bcb3728a4555c346e8c04399e98e73d74f41d10d5f9481d6447df4e",
+    "companies.csv": "378c3ee5f7c3703ca9966d506e545ddea08379aa33465ec761addecdb9761a18",
+    "coverage.csv": "8da5e22204d584e0fa60e7e3e8d8160db40628b0addedc4280acdc69f28138fd",
+    "dashboard.html": "664cd8f3bb3325d3c19d98428465c5ffa56a947d8cb9efd0d8b4238a72483c8a",
+    "dq_issues.csv": "2a285f8c6fbd9d064a10a741b7439482648e4e691a8aa8a89e929fd68d183dce",
+    "filings.csv": "6bb7e8647861d347e02c59231325e69752538f4e2a605118f7d8e988f6bacbb4",
+    "finsight.sqlite": "c975fd8397a1a972c10a7ee58c09f3ffd04e1a41635ead5f279fd5857bb1c7d1",
+    "periods.csv": "8f4a6972aa6548af8231e36b4a20350d02a53c29b599c24d6fb5b84babc9b26b",
+    "raw_facts.csv": "0412e0a1de33161bdc02dcdccbc61904515eea1159c7d73d6e3aca1304b3d38a",
+    "standardized_facts.csv": "81afe8adef7815f2d62b7a01ac81c1379c89aecb9fa46479bf618e38c4ee4123",
+    "transformation_log.csv": "4f256f3dbcbdb76960460fbab6cc6f1f652b49782eadc7fef10e79c54018f0ed"
+  },
+  "policy": "latest",
+  "run_utc": "2026-12-14T21:11:35+00:00",
+  "sec_cache_manifest": {},
+  "selected_count": 501,
+  "test_counts": {
+    "FLAG": 24,
+    "NOT_TESTED": 52,
+    "PASS": 149
+  },
+  "tickers": [
+    "MSFT",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "META"
+  ],
+  "version": "1.0.0",
+  "years": 5
+}

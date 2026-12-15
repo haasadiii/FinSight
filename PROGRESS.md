@@ -1,0 +1,8 @@
+# V4 implementation checkpoints
+
+- P0 complete: original V3 zip checksum matched; ten original upload hashes matched; V3 reproduced; original 32 tests passed; V4 rebuilt from genuine local data and nine baseline CSVs compared byte-for-byte; interactive loopback app and standalone dashboard implemented; 50 final tests passed.
+- P1 complete within local scope: evidence drill-down, descriptive peer metrics, normalized evidence bridges, audit review history and attachment API, saved runs, hypothetical scenario, additional ratios, exploratory historical screen, report exports, actual workbook formulas, Power BI implementation assets, offline browser DOM screenshots, benchmark and career guide.
+- P2 partial: live SEC refresh code is present and uses existing rate/caching client, DNS blocked; no HTTP capture claim. Optional report PDF endpoint validated. No unnecessary FastAPI, DuckDB, Docker, cloud deployment or cost; stdlib application already serves tested JSON endpoints. Power BI Desktop and normal browser navigation unavailable.
+
+## Recovery / continuation
+Complete ZIP contains recoverable V3 archive and original JSONs. From repository root run `python -m finsight.v3 --out outputs/rebuilt_v3`, then `python -m finsight.v4 --out outputs/rebuilt_v4` (choose unused output paths), `python -m unittest discover -s tests -v`, `python -m finsight.app`. To regenerate exports, see README and scripts. Re-run optional browser smoke on an unrestricted local machine, run Power BI acceptance checks from `powerbi_v4/README.md`, and capture live SEC using a real contact and fresh cache. Preserve new sources and outputs under new paths rather than changing baseline. No unresolved P0 data or accounting discrepancy was silently overwritten.

@@ -1,0 +1,5 @@
+{
+  "scope": "narrow credential regex scan (AWS key/GitHub PAT/OpenAI-style secret/private-key markers), not full security audit",
+  "files_scanned": 111,
+  "matching_files": []
+}

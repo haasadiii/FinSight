@@ -1,0 +1,20 @@
+{
+  "prior_source_checks": 92,
+  "prior_source_selected_matches": 92,
+  "prior_source_same_filing_matches": 92,
+  "audit_status_transitions": {
+    "PASS -> PASS": 224,
+    "NOT_TESTED -> NOT_TESTED": 81,
+    "FLAG -> FLAG": 41,
+    "PASS -> NOT_TESTED": 4,
+    "NOT_TESTED -> PASS": 20,
+    "FLAG -> NOT_TESTED": 3,
+    "NOT_TESTED -> FLAG": 2
+  },
+  "workbook_formula_count": 1286,
+  "workbook_error_cells": 0,
+  "output_manifest_verified": true,
+  "js_syntax_checked": true,
+  "powerbi_csv_keys_checked": true,
+  "powerbi_desktop_executed": false
+}

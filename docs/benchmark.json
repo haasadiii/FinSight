@@ -1,0 +1,37 @@
+{
+  "method": "7 fresh subprocess runs per version, including import, CSV, SQLite, dashboard, manifest; warm OS cache; no network, Excel or PDF",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "results": {
+    "v1": {
+      "seconds": [
+        1.3582284700000002,
+        1.0577151900000104,
+        1.1263094259999775,
+        1.254017583999996,
+        1.3994424089999882,
+        1.2436856439999815,
+        1.021482725999988
+      ],
+      "median_seconds": 1.2436856439999815,
+      "min_seconds": 1.021482725999988,
+      "max_seconds": 1.3994424089999882,
+      "output_bytes": 2886057
+    },
+    "v2": {
+      "seconds": [
+        1.2198687879999852,
+        1.2017170990000068,
+        1.1198443239999847,
+        1.4402635429999862,
+        1.508022619000002,
+        1.2363659510000105,
+        1.2142184070000042
+      ],
+      "median_seconds": 1.2198687879999852,
+      "min_seconds": 1.1198443239999847,
+      "max_seconds": 1.508022619000002,
+      "output_bytes": 3444991
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "periods.csv": true,
+  "raw_facts.csv": true,
+  "standardized_facts.csv": true,
+  "audit_results.csv": true,
+  "analytics.csv": true,
+  "transformation_log.csv": true,
+  "dq_issues.csv": true,
+  "coverage.csv": true,
+  "v2_v3_comparison.csv": true
+}

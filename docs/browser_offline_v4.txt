@@ -1,0 +1,7 @@
+PASS issuer and period selection, revenue anchor
+PASS statement filtering and evidence drill-down
+PASS audit procedure evidence and Microsoft CFO value
+PASS browser scenario calculation (10% growth)
+PASS peer selection and metric filter
+PASS export CSV serialization (download transport not exercised)
+6 offline Chromium DOM checks passed; no page errors. Loaded via set_content; file:// and local HTTP browser navigation blocked.

@@ -1,0 +1,14 @@
+{
+  "formula_rows": 400,
+  "match": 312,
+  "both_blank": 88,
+  "check": 0,
+  "advanced_ratio_rows": 250,
+  "advanced_match": 186,
+  "advanced_blank": 64,
+  "advanced_check": 0,
+  "scenario_cells": 21,
+  "scenario_match": 21,
+  "statement_cells": 975,
+  "statement_match": 975
+}

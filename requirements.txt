@@ -1,0 +1,3 @@
+# Python >=3.10. Core ingestion, local application, tests, and HTML use the standard library.
+# Optional issuer PDF support: pip install -r requirements-reporting.txt
+# Advanced XLSX builder: artifact_tool (authoring runtime package; availability varies).

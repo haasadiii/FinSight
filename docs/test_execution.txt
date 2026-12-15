@@ -1,0 +1,17 @@
+test_cache_integrity (test_finsight.SelectionTests.test_cache_integrity) ... ok
+test_companyfacts_parser (test_finsight.SelectionTests.test_companyfacts_parser) ... ok
+test_duplicate_and_conflict (test_finsight.SelectionTests.test_duplicate_and_conflict) ... ok
+test_numbers_and_transition (test_finsight.SelectionTests.test_numbers_and_transition) ... ok
+test_period_classification (test_finsight.SelectionTests.test_period_classification) ... ok
+test_reject_bad_observations (test_finsight.SelectionTests.test_reject_bad_observations) ... ok
+test_revision_and_original_policy (test_finsight.SelectionTests.test_revision_and_original_policy) ... ok
+test_comparative_and_no_invented_liabilities (test_finsight.SnapshotTests.test_comparative_and_no_invented_liabilities) ... ok
+test_database_and_repeatability (test_finsight.SnapshotTests.test_database_and_repeatability) ... ok
+test_known_values_and_53_week_year (test_finsight.SnapshotTests.test_known_values_and_53_week_year) ... ok
+test_lineage (test_finsight.SnapshotTests.test_lineage) ... ok
+test_scope_and_core (test_finsight.SnapshotTests.test_scope_and_core) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.302s
+
+OK

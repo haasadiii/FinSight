@@ -1,0 +1,62 @@
+[
+  {
+    "original": "CIK0000320193 (1)(1).json",
+    "normalized": "submissions/CIK0000320193.json",
+    "sha256": "303b9b9a5b32474c109f1760e5035185f7aee83f526b597d6ef276b89eed535a",
+    "bytes": 163883
+  },
+  {
+    "original": "CIK0000320193(1).json",
+    "normalized": "companyfacts/CIK0000320193.json",
+    "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+    "bytes": 3859564
+  },
+  {
+    "original": "CIK0000789019 (1)(1).json",
+    "normalized": "companyfacts/CIK0000789019.json",
+    "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+    "bytes": 4938072
+  },
+  {
+    "original": "CIK0000789019(1).json",
+    "normalized": "submissions/CIK0000789019.json",
+    "sha256": "d703510240333bf6f8f1e268dc95041631096750453829139c3a2a15067fd453",
+    "bytes": 186426
+  },
+  {
+    "original": "CIK0001018724 (1)(1).json",
+    "normalized": "submissions/CIK0001018724.json",
+    "sha256": "718793cf61a484505c028d5d5fa3e0ae623a76f8e30f3b1a095fe36d00119d7b",
+    "bytes": 159820
+  },
+  {
+    "original": "CIK0001018724(1).json",
+    "normalized": "companyfacts/CIK0001018724.json",
+    "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+    "bytes": 4554378
+  },
+  {
+    "original": "CIK0001326801 (1)(1).json",
+    "normalized": "submissions/CIK0001326801.json",
+    "sha256": "37b918b433412c6107b254463772984f867bf04fdbf522541fa2029f8da1578e",
+    "bytes": 157353
+  },
+  {
+    "original": "CIK0001326801(1).json",
+    "normalized": "companyfacts/CIK0001326801.json",
+    "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+    "bytes": 2810958
+  },
+  {
+    "original": "CIK0001652044 (1)(1).json",
+    "normalized": "submissions/CIK0001652044.json",
+    "sha256": "a94971a8d7ac78460f39a1cbd217408fbf7b07bd1ce2950796677f23ae592414",
+    "bytes": 152467
+  },
+  {
+    "original": "CIK0001652044(1).json",
+    "normalized": "companyfacts/CIK0001652044.json",
+    "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+    "bytes": 3251685
+  }
+]

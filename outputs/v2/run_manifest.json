@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-12-14",
+  "counts": {
+    "analytics": 25,
+    "audit_results": 375,
+    "companies": 5,
+    "coverage": 32,
+    "dq_issues": 218,
+    "filings": 15,
+    "periods": 25,
+    "raw_facts": 628,
+    "standardized_facts": 800,
+    "transformation_log": 845
+  },
+  "input_sha256": {
+    "companies.json": "0a8134da0a1bc1ef8b2b0da45dfe1857a4fbfeb1ca7458fbdd519a84a3b0f233",
+    "sec_download_urls.csv": "3aabd45f9fface3d8ff626c651203cd7cfc882dcb2ab7d53bb38fa15859ed91e",
+    "snapshot_facts.csv": "ed569a221f8fd6b8e9d8e75a621634f77522674fa4a00c4baa4a952d419abc49",
+    "snapshot_filings.csv": "6bb7e8647861d347e02c59231325e69752538f4e2a605118f7d8e988f6bacbb4",
+    "snapshot_periods.csv": "4255c75bf9828d7c032a6a009d1583c65fd73179967284746ced67ed87a3c7d0",
+    "snapshot_v2_additions.csv": "d8f82e3f9672ab325c7bcebe2133afdbee87325547d491b40e4b843a9af7c015",
+    "source_verification.csv": "628d1971239d6b7b1136bc83487537f1c703d62e31d2f60990355e94c350be67",
+    "taxonomy.json": "a6ea93167c9c7d85b4e513bbaac95aa7fe68c72faaa9ae00ee51bfbd53514eef",
+    "taxonomy_v2.json": "8c426556d8287c0ed12da57e8a03a5f843bf9e770ae33c0a2716ece69b09ef0a",
+    "thresholds.json": "4551be8d7d404e2370bcf9a08484c91c6bd79590c91618caa5276282abea524a"
+  },
+  "legacy_expected": 700,
+  "legacy_selected": 556,
+  "mode": "snapshot",
+  "output_sha256": {
+    "analytics.csv": "612e5935a804686283b6779d869ee4df26abb23ba2f4179f74093daecd593dcc",
+    "audit_results.csv": "f7c1defc1d2a072d2243d221e22bb8d9cc2063fa039853f30c14732eb656d303",
+    "audit_summary.md": "9eefb974847b6ad9422c99f7aa5346a1e1c2d854a7e97d0f88b389d5520187a9",
+    "companies.csv": "378c3ee5f7c3703ca9966d506e545ddea08379aa33465ec761addecdb9761a18",
+    "coverage.csv": "80151ff0f0548a3d7c70a3465608018be69ceb6924951853e294fa87ecb55a1d",
+    "dashboard.html": "ad7943985f81969406bd5ccd6dd7efd9fd06f3115bb4c166265ed946186ed058",
+    "dq_issues.csv": "7ad3346efc24fc9de9c543fc827377528cc6c5c5d9d6a2c986134afc9492c427",
+    "filings.csv": "6bb7e8647861d347e02c59231325e69752538f4e2a605118f7d8e988f6bacbb4",
+    "finsight.sqlite": "2c9da35ab750daf26c58b9fc4fa59ba8a1e59e86cbd65270eea5f31ec982a604",
+    "periods.csv": "8f4a6972aa6548af8231e36b4a20350d02a53c29b599c24d6fb5b84babc9b26b",
+    "raw_facts.csv": "c6adbe98ad0651fa7a5c1ae5dab4a80cc67c57c841c83b75b4afc881aca431c4",
+    "standardized_facts.csv": "3b7e3015d1c1db24db68e778c1601abf2ff0dfa3ff4b8b6c69d3c2642ba0a7f7",
+    "transformation_log.csv": "53618e9d1e4fde50758b0e734d84f00af70ed259597ce33bc672867c46277aca"
+  },
+  "policy": "latest",
+  "run_utc": "2026-12-14T22:53:01+00:00",
+  "sec_cache_manifest": {},
+  "selected_count": 583,
+  "test_counts": {
+    "FLAG": 44,
+    "NOT_TESTED": 103,
+    "PASS": 228
+  },
+  "tickers": [
+    "MSFT",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "META"
+  ],
+  "version": "2.0.0",
+  "years": 5
+}

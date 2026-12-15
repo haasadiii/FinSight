@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "companies": 5,
+    "periods": 25,
+    "filings": 36,
+    "raw_facts": 27003,
+    "standardized_facts": 975,
+    "transformation_log": 27224,
+    "dq_issues": 228,
+    "analytics": 25,
+    "audit_results": 375,
+    "coverage": 39,
+    "v2_v3_comparison": 975
+  },
+  "selected_count": 754,
+  "test_counts": {
+    "PASS": 241,
+    "NOT_TESTED": 91,
+    "FLAG": 43
+  },
+  "comparison_counts": {
+    "MATCH": 556,
+    "NEW_XBRL": 92,
+    "BOTH_MISSING": 125,
+    "NEW_METRIC": 175,
+    "V2_ONLY": 25,
+    "DIFFERENT": 2
+  }
+}

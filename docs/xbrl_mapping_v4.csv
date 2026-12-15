@@ -1,0 +1,40 @@
+metric,statement,kind,unit,ordered_us_gaap_concepts,core,scope_note
+revenue,income,duration,USD,RevenueFromContractWithCustomerExcludingAssessedTax;SalesRevenueNet;Revenues,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+cost_of_revenue,income,duration,USD,CostOfRevenue;CostOfGoodsAndServicesSold;CostOfGoodsSold,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+gross_profit,income,duration,USD,GrossProfit,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+operating_income,income,duration,USD,OperatingIncomeLoss,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+net_income,income,duration,USD,NetIncomeLoss,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+pretax_income,income,duration,USD,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest;IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+income_tax,income,duration,USD,IncomeTaxExpenseBenefit,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+research_development,income,duration,USD,ResearchAndDevelopmentExpense,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+selling_general_admin,income,duration,USD,SellingGeneralAndAdministrativeExpense,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+eps_diluted,income,duration,USD/shares,EarningsPerShareDiluted,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+assets,balance,instant,USD,Assets,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+liabilities,balance,instant,USD,Liabilities,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+equity,balance,instant,USD,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest;StockholdersEquity,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+current_assets,balance,instant,USD,AssetsCurrent,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+current_liabilities,balance,instant,USD,LiabilitiesCurrent,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+cash,balance,instant,USD,CashAndCashEquivalentsAtCarryingValue,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+receivables,balance,instant,USD,AccountsReceivableNetCurrent,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+inventory,balance,instant,USD,InventoryNet,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+ppe_net,balance,instant,USD,PropertyPlantAndEquipmentNet,False,Narrow reported PP&E
+long_term_debt_noncurrent,balance,instant,USD,LongTermDebtNoncurrent,False,Narrow noncurrent debt
+operating_cash_flow,cashflow,duration,USD,NetCashProvidedByUsedInOperatingActivities,True,Use exact US GAAP tag; missing/ambiguous stays NULL
+investing_cash_flow,cashflow,duration,USD,NetCashProvidedByUsedInInvestingActivities,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+financing_cash_flow,cashflow,duration,USD,NetCashProvidedByUsedInFinancingActivities,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+capex,cashflow,duration,USD,PaymentsToAcquirePropertyPlantAndEquipment,True,Narrow PP&E purchases only
+depreciation_amortization,cashflow,duration,USD,DepreciationDepletionAndAmortization;DepreciationAndAmortization,False,Combined D&A only when matching taxonomy
+stock_compensation,cashflow,duration,USD,ShareBasedCompensation,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+dividends_paid,cashflow,duration,USD,PaymentsOfDividends;PaymentsOfDividendsCommonStock,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+share_repurchases,cashflow,duration,USD,PaymentsForRepurchaseOfCommonStock,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+fx_cash,cashflow,duration,USD,EffectOfExchangeRateOnCashAndCashEquivalents,False,Cash-only FX scope
+change_cash,cashflow,duration,USD,CashAndCashEquivalentsPeriodIncreaseDecrease,False,Cash-only movement
+fx_restricted,cashflow,duration,USD,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents;EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations,False,Restricted cash FX scope; may include disposal groups
+change_restricted,cashflow,duration,USD,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecrease;CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,False,Cash including restricted cash movement
+productive_asset_purchases,cashflow,duration,USD,PaymentsToAcquireProductiveAssets,False,Broader productive asset purchase scope; never coerce into narrow capex
+ppe_including_finance_leases,balance,instant,USD,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,False,Distinct PP&E and finance lease scope
+debt_and_finance_leases_noncurrent,balance,instant,USD,LongTermDebtAndCapitalLeaseObligations,False,Distinct combined finance lease scope
+depreciation_only,cashflow,duration,USD,Depreciation,False,Tangible depreciation only
+amortization_intangibles,cashflow,duration,USD,AmortizationOfIntangibleAssets,False,Intangible amortization only
+accounts_payable,balance,instant,USD,AccountsPayableCurrent,False,Use exact US GAAP tag; missing/ambiguous stays NULL
+operating_lease_liability_noncurrent,balance,instant,USD,OperatingLeaseLiabilityNoncurrent,False,Use exact US GAAP tag; missing/ambiguous stays NULL

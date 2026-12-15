@@ -1,0 +1,36 @@
+{
+  "version": "4.0.0",
+  "source_hashes_verified": 10,
+  "v3_financial_csvs_byte_identical": 9,
+  "output_hashes_verified": 17,
+  "selected_reported_values": 768,
+  "audit_counts": {
+    "PASS": 244,
+    "NOT_TESTED": 88,
+    "FLAG": 43
+  },
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "normalized_links": {
+    "audit_evidence": 1055,
+    "ratio_evidence": 493,
+    "anomaly_evidence": 150,
+    "source_manifest": 10
+  },
+  "excel_formula_count": 2789,
+  "excel_cached_error_cells": 0,
+  "software_tests_passed": 50,
+  "offline_dom_checks_passed": 6,
+  "live_sec_http": "not executed; DNS failed",
+  "normal_browser_navigation": "blocked; offline set_content and Python HTTP tests executed",
+  "power_bi_desktop": "not executed",
+  "source_restore": "10 original uploaded files restored and hash verified",
+  "lightweight_checkout": {
+    "discovered": 50,
+    "passed": 33,
+    "skipped_missing_source_files": 17,
+    "failed": 0,
+    "seconds": 1.607,
+    "log": "docs/test_execution_thin_v4.txt"
+  }
+}

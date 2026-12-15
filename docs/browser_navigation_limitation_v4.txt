@@ -1,0 +1,1 @@
+Normal Chromium page.goto to loopback HTTP and file:// returned net::ERR_BLOCKED_BY_ADMINISTRATOR. Actual offline DOM check used set_content on generated HTML; Python HTTP integration tests executed separately.
