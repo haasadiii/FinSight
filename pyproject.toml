@@ -1,0 +1,48 @@
+[project]
+name = "finsight"
+version = "4.1.0"
+description = "Evidence-linked financial statement analytics and audit procedures on SEC XBRL data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hamid Asadi" }]
+dependencies = []  # the core pipeline, web app and dashboard use only the standard library
+
+[project.optional-dependencies]
+reporting = ["reportlab==4.4.9"]
+browser-qa = ["playwright==1.57.0"]
+dev = ["ruff>=0.6"]
+
+[project.scripts]
+finsight = "finsight.engine:main"
+finsight-app = "finsight.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["finsight*"]
+
+[tool.setuptools.package-data]
+finsight = ["web/*.html"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["docs/history"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = [
+    "E501",  # long lines are left to the formatter (long strings and SQL stay intact)
+    "B008",  # frozen dataclass defaults in signatures are intentional
+    "B023",  # closures in loops are called within the same iteration
+    "UP006", "UP035",  # keep typing style compatible with the original code
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Earlier runners are kept byte-for-byte equivalent for reproducibility, not restyled.
+"finsight/legacy/*" = ["E701", "E702", "E703", "E731", "E741", "B", "UP"]
+"scripts/*" = ["E701", "E702", "E703", "E731", "E741", "B", "UP"]
+"tests/*" = ["E701", "E702", "E703", "E731", "E741", "B", "UP", "I001"]

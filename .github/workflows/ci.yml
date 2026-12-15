@@ -1,22 +1,39 @@
-name: FinSight offline validation
-on: [push, pull_request]
+name: CI
+
+on:
+  push:
+  pull_request:
+
 jobs:
-  tests:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "ruff==0.16.9"
+      - name: Lint
+        run: ruff check .
+      - name: Check formatting
+        run: ruff format --check .
+
+  test:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ['3.10', '3.12']
+        python-version: ["3.10", "3.12"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install -r requirements-reporting.txt
-      - run: python -m unittest discover -s tests -v
-      - run: python -m finsight --mode snapshot --out outputs/ci_run
-      - run: python -m finsight.v2 --mode snapshot --out outputs/ci_v2
-      - name: Rebuild genuine V3 and V4 when full input bundle is present
-        if: ${{ hashFiles('sources/sec/companyfacts/CIK0000789019.json') != '' }}
+      - name: Unit and integration tests (full pipeline on the SEC test fixture)
+        run: python -m unittest discover -s tests -v
+      - name: Command-line run on the SEC test fixture
+        run: python -m finsight --source tests/fixtures/sec_reduced --out outputs/ci_run
+      - name: Legacy snapshot runners still run
         run: |
-          python -m finsight.v3 --out outputs/ci_v3
-          python -m finsight.v4 --out outputs/ci_v4
+          python -m finsight.legacy.v1_cli --mode snapshot --out outputs/ci_v1
+          python -m finsight.legacy.v2_runner --mode snapshot --out outputs/ci_v2
